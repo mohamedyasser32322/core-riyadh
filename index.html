@@ -40,6 +40,7 @@ a{color:inherit}
 .eye{color:var(--or);font:700 14px "Alexandria",sans-serif;margin:0 0 10px}
 h2{font-size:clamp(30px,4.6vw,48px);line-height:1.12;margin:0 0 14px;font-weight:800}
 .lead{color:var(--mute);max-width:60ch;margin:0}
+.crd{position:absolute;bottom:6px;left:10px;z-index:3;font:400 10px/1.2 system-ui,sans-serif;color:rgba(255,255,255,.55);direction:ltr;pointer-events:none;text-shadow:0 1px 2px rgba(0,0,0,.8)}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
@@ -56,7 +57,7 @@ h2{font-size:clamp(30px,4.6vw,48px);line-height:1.12;margin:0 0 14px;font-weight
 </style>
 <header class="top"><div class="wrap">
 <a class="logo" href="#"><i aria-hidden="true"></i>كور وتخريم الرياض</a>
-<a class="btn o" href="tel:+9665XXXXXXXX" data-tel><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>اتصل الحين</a>
+<a class="btn o" href="tel:+9665XXXXXXXX" data-tel><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>اتصل الحين</span></a>
 </div></header>
 
 <style>
@@ -85,7 +86,7 @@ h1 span{display:block;padding-bottom:.14em;background:linear-gradient(90deg,var(
 .rig .core{animation:core 4.8s cubic-bezier(.45,0,.3,1) infinite}
 @keyframes core{0%,62%{opacity:0;transform:translateY(0)}72%{opacity:1;transform:translateY(0)}92%{opacity:1;transform:translateY(-118px)}100%{opacity:0;transform:translateY(-118px)}}
 </style>
-<section class="hero"><div class="bg" role="img" aria-label="فني يشغّل مكينة كور على أرضية خرسانية"></div><div class="wrap hg">
+<section class="hero"><div class="bg" role="img" aria-label="فني يشغّل مكينة كور على أرضية خرسانية"></div><span class="crd" id="crh"></span><div class="wrap hg">
 <div>
 <div class="badge rv"><b></b>متوفرين داخل الرياض</div>
 <h1 class="rv">كور وتخريم خرسانة<span>في الرياض</span></h1>
@@ -162,7 +163,7 @@ h1 span{display:block;padding-bottom:.14em;background:linear-gradient(90deg,var(
 .ba:focus-within{outline:3px solid var(--or2);outline-offset:3px}
 .gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:22px}
 .gi{margin:0;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
-.gi img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .8s;background:linear-gradient(135deg,#2a2826,#1c1b1a)}
+.gw{position:relative;overflow:hidden}.gi img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .8s;background:linear-gradient(135deg,#2a2826,#1c1b1a)}
 .gi:hover img{transform:scale(1.06)}
 .gi figcaption{padding:14px 16px;color:var(--mute);font-size:15px}
 .note{color:var(--mute);font-size:14px;margin:18px 0 0}
@@ -271,14 +272,44 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 @keyframes wa{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
 </style>
 <section class="end"><div class="wrap"><div class="box rv">
-<div><h2>عندك فتحة تبي تفتحها؟</h2><p>أرسل صورة المكان على الواتساب، ونرد عليك بالسعر.</p></div>
+<div><h2>تحتاج كور أو تخريم؟</h2><p>صوّر المكان وأرسله على الواتساب، ونرد عليك بالسعر والموعد.</p></div>
 <div class="cta"><a class="btn k" href="https://wa.me/9665XXXXXXXX?text=السلام عليكم، أبي خدمة كور وتخريم" data-wa target="_blank" rel="noopener">واتساب</a><a class="btn g" style="border-color:rgba(26,12,0,.3)" href="tel:+9665XXXXXXXX" data-tel>اتصال</a></div>
 </div></div></section>
-<footer><div class="wrap"><span>كور وتخريم الرياض · فتحات خرسانة بمكينة كور ألماس</span><details class="cr"><summary>مصادر الصور</summary><ul><li><a href="https://commons.wikimedia.org/wiki/File:Pr%C3%A4torium_K%C3%B6ln_-_Freilegung_Decke_im_Innenhof_Spanischer_Bau-6800.jpg" target="_blank" rel="noopener">hero</a> · Raimond Spekking · CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Core_drill_in_action_IMG_20201029_165550.jpg" target="_blank" rel="noopener">before</a> · PJeganathan · CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Core_drill_hole_IMG_20201029_170423504.jpg" target="_blank" rel="noopener">after</a> · PJeganathan · CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Hohlbohrkern.jpg" target="_blank" rel="noopener">core</a> · Nightflyer · CC BY-SA 3.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Mock_Wall_(3971353501).jpg" target="_blank" rel="noopener">cores</a> · PEO ACWA · CC BY 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Foro600mm.jpg" target="_blank" rel="noopener">big</a> · Costantino Figini · Public domain</li><li><a href="https://commons.wikimedia.org/wiki/File:Azione_1_carotatrice_stazionaria.jpg" target="_blank" rel="noopener">rig</a> · Costantino Figini · Public domain</li><li><a href="https://commons.wikimedia.org/wiki/File:Carotatrice_portatile.jpg" target="_blank" rel="noopener">hand</a> · Costantino Figini · Public domain</li><li><a href="https://commons.wikimedia.org/wiki/File:Cavalcavia.jpg" target="_blank" rel="noopener">bridge</a> · Costantino Figini · Public domain</li><li><a href="https://commons.wikimedia.org/wiki/File:Fancoil_unit_sl_silicone_firestop.jpg" target="_blank" rel="noopener">pipes</a> · Achim Hering · CC BY 3.0</li></ul></details></div></footer>
+<footer><div class="wrap"><span>كور وتخريم الرياض · فتحات خرسانة بمكينة كور ألماس</span></div></footer>
+<nav class="mbar" aria-label="تواصل"><a class="btn w" href="https://wa.me/9665XXXXXXXX?text=السلام عليكم، أبي خدمة كور وتخريم" data-wa target="_blank" rel="noopener">واتساب</a><a class="btn o" href="tel:+9665XXXXXXXX" data-tel>اتصال</a></nav>
 <a class="fab" href="https://wa.me/9665XXXXXXXX?text=السلام عليكم، أبي خدمة كور وتخريم" data-wa target="_blank" rel="noopener" aria-label="تواصل واتساب"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2.1 1.3 2.4 1.4.3.2.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></a>
 
+<style>
+.mbar{display:none}
+@media(max-width:700px){
+body{font-size:16px}
+.svc,.how,.why,.faq,.res{padding:64px 0}.area{padding:56px 0}
+.hero{padding:28px 0 36px}.hero p.lead{font-size:17px}
+.hg{gap:10px}.rig{max-width:210px;margin:6px auto -10px}
+h1{font-size:clamp(36px,10.5vw,48px)}
+.cta{margin-top:22px}.cta .btn{flex:1;justify-content:center;min-width:0;padding:0 14px}
+.chips{gap:8px 16px;margin-top:20px;font-size:14px}
+.sv{min-height:250px}.sg{gap:14px;margin-top:28px}
+.ph{aspect-ratio:4/3}
+.gl{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-20px;padding:0 20px 6px;scrollbar-width:none}
+.gl::-webkit-scrollbar{display:none}
+.gi{flex:0 0 82%;scroll-snap-align:center}
+.steps{gap:14px;margin-top:28px}.st{padding:22px 20px}
+.wi{padding:14px}
+.box{padding:36px 22px;border-radius:24px}.box .cta{width:100%}
+.fab{display:none}
+.mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(19,19,19,.92);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.mbar .btn{justify-content:center;min-height:50px;padding:0 10px;font-size:16px}
+footer{padding-bottom:110px}
+.top .wrap{height:60px}.logo{font-size:17px}.logo i{width:28px;height:28px;border-width:3px}
+.top .btn{min-height:40px;padding:0 12px;font-size:14px}
+summary{font-size:16px;padding:16px 18px}
+}
+@media(max-width:360px){.top .btn span{display:none}.chips span:nth-child(4){display:none}}
+</style>
 <script>
 {
+const CR={"hero": "تصوير: Raimond Spekking · CC BY-SA 4.0", "before": "تصوير: PJeganathan · CC BY-SA 4.0", "after": "تصوير: PJeganathan · CC BY-SA 4.0", "core": "تصوير: Nightflyer · CC BY-SA 3.0", "cores": "تصوير: PEO ACWA · CC BY 2.0", "big": "", "rig": "", "hand": "", "bridge": "", "pipes": "تصوير: Achim Hering · CC BY 3.0"};
 const IM={"hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Pr%C3%A4torium_K%C3%B6ln_-_Freilegung_Decke_im_Innenhof_Spanischer_Bau-6800.jpg/1920px-Pr%C3%A4torium_K%C3%B6ln_-_Freilegung_Decke_im_Innenhof_Spanischer_Bau-6800.jpg", "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Core_drill_in_action_IMG_20201029_165550.jpg/1280px-Core_drill_in_action_IMG_20201029_165550.jpg", "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Core_drill_hole_IMG_20201029_170423504.jpg/1280px-Core_drill_hole_IMG_20201029_170423504.jpg", "core": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Hohlbohrkern.jpg/960px-Hohlbohrkern.jpg", "cores": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Mock_Wall_%283971353501%29.jpg/1280px-Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Mock_Wall_%283971353501%29.jpg", "big": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Foro600mm.jpg/960px-Foro600mm.jpg", "rig": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Azione_1_carotatrice_stazionaria.jpg/1280px-Azione_1_carotatrice_stazionaria.jpg", "hand": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Carotatrice_portatile.jpg/960px-Carotatrice_portatile.jpg", "bridge": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Cavalcavia.jpg/1280px-Cavalcavia.jpg", "pipes": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Fancoil_unit_sl_silicone_firestop.jpg/960px-Fancoil_unit_sl_silicone_firestop.jpg"};
 const SV=[
  ['فتحات المكيفات','لمواسير السبليت والمركزي، بالمقاس والمكان اللي يحتاجه فني التكييف.','after'],
@@ -288,14 +319,14 @@ const SV=[
  ['تخريم أسقف وأرضيات','نفتح في السقف والأرضية الخرسانية بنفس الدقة.','hero'],
  ['قص خرسانة','فتح باب أو شباك في جدار خرساني بقص مستقيم ونظيف.','rig']
 ];
-document.getElementById('sg').innerHTML=SV.map((s,i)=>`<article class="sv rv"><div class="im" style="background-image:url('${IM[s[2]]}'),linear-gradient(135deg,#2a2826,#1c1b1a)"></div><div class="tx"><div class="n">0${i+1}</div><h3>${s[0]}</h3><p>${s[1]}</p></div></article>`).join('');
-document.getElementById('ph').style.backgroundImage=`url('${IM.before}'),linear-gradient(135deg,#2a2826,#1c1b1a)`;
-document.getElementById('ba').innerHTML=`<img src="${IM.after}" alt="فتحة كور دايرية نظيفة في جدار بعد ما خلص الشغل"><div class="bb" id="bb"><img src="${IM.before}" alt="مكينة كور مركّبة على الجدار أثناء التخريم"></div><span class="tg a">بعد</span><span class="tg b">أثناء الشغل</span><div class="hd" id="hd"><i></i></div><input type="range" min="0" max="100" value="50" id="br" aria-label="اسحب للمقارنة بين أثناء الشغل وبعده">`;
+document.getElementById('sg').innerHTML=SV.map((s,i)=>`<article class="sv rv"><div class="im" style="background-image:url('${IM[s[2]]}'),linear-gradient(135deg,#2a2826,#1c1b1a)"></div>${CR[s[2]]?`<span class="crd" style="top:8px;bottom:auto">${CR[s[2]]}</span>`:''}<div class="tx"><div class="n">0${i+1}</div><h3>${s[0]}</h3><p>${s[1]}</p></div></article>`).join('');
+document.getElementById('crh').textContent=CR.hero;document.getElementById('ph').insertAdjacentHTML('beforeend',`<span class="crd" style="top:8px;bottom:auto">${CR.before}</span>`);document.getElementById('ph').style.backgroundImage=`url('${IM.before}'),linear-gradient(135deg,#2a2826,#1c1b1a)`;
+document.getElementById('ba').innerHTML=`<img src="${IM.after}" alt="فتحة كور دايرية نظيفة في جدار بعد ما خلص الشغل"><div class="bb" id="bb"><img src="${IM.before}" alt="مكينة كور مركّبة على الجدار أثناء التخريم"></div><span class="tg a">بعد</span><span class="tg b">أثناء الشغل</span><div class="hd" id="hd"><i></i></div><span class="crd">${CR.after}</span><input type="range" min="0" max="100" value="50" id="br" aria-label="اسحب للمقارنة بين أثناء الشغل وبعده">`;
 const br=document.getElementById('br'),bb=document.getElementById('bb'),hd=document.getElementById('hd');
 const setB=v=>{bb.style.clipPath=`inset(0 ${100-v}% 0 0)`;hd.style.left=v+'%'};br.addEventListener('input',e=>setB(+e.target.value));setB(50);
 let swept=false;new IntersectionObserver(es=>{if(es[0].isIntersecting&&!swept&&!matchMedia('(prefers-reduced-motion:reduce)').matches){swept=true;let t0=null;const f=ts=>{t0??=ts;const p=Math.min(1,(ts-t0)/1800),v=50+Math.sin(p*Math.PI*2)*30*(1-p);setB(v);br.value=v;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}},{threshold:.5}).observe(document.getElementById('ba'));
 const GL=[['after','فتحة مكيف دايرية في جدار، نظيفة وجاهزة للماسورة'],['core','أسطوانة الخرسانة اللي تطلع من الكور، القص ناعم بدون تكسير'],['cores','أسطوانات خرسانة طلعت من جدار سميك'],['big','فتحة كبيرة بقطر ٦٠ سم في جدار خرساني'],['bridge','كور في سقف خرساني على ارتفاع'],['pipes','مواسير مركّبة في فتحات كور بأرضية خرسانية']];
-document.getElementById('gl').innerHTML=GL.map(g=>`<figure class="gi rv"><img src="${IM[g[0]]}" alt="${g[1]}" loading="lazy"><figcaption>${g[1]}</figcaption></figure>`).join('');
+document.getElementById('gl').innerHTML=GL.map(g=>`<figure class="gi rv"><div class="gw"><img src="${IM[g[0]]}" alt="${g[1]}" loading="lazy">${CR[g[0]]?`<span class="crd">${CR[g[0]]}</span>`:''}</div><figcaption>${g[1]}</figcaption></figure>`).join('');
 const words=['كور خرسانة','تخريم جدران','فتحات مكيفات','تخريم سقف','قص خرسانة','سباكة وصرف','شفاطات مطابخ','داخل الرياض'];
 document.getElementById('tk').innerHTML=[...words,...words,...words,...words].map(w=>`<span>${w}</span>`).join('');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
