@@ -49,7 +49,7 @@ h2{font-size:clamp(30px,4.6vw,48px);line-height:1.12;margin:0 0 14px;font-weight
 <body>
 <style>
 .top{position:sticky;top:0;z-index:20;background:rgba(19,19,19,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:68px}
+.top .wrap{display:flex;align-items:center;justify-content:center;gap:12px;height:68px}
 .logo{display:flex;align-items:center;gap:10px;font:800 20px "Alexandria",sans-serif;text-decoration:none}
 .logo i{width:34px;height:34px;border-radius:50%;border:4px solid var(--or);display:grid;place-items:center;font-style:normal}
 .logo i::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--or)}
@@ -57,7 +57,7 @@ h2{font-size:clamp(30px,4.6vw,48px);line-height:1.12;margin:0 0 14px;font-weight
 </style>
 <header class="top"><div class="wrap">
 <a class="logo" href="#"><i aria-hidden="true"></i>كور وتخريم الرياض</a>
-<a class="btn o" href="tel:+9665XXXXXXXX" data-tel><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>اتصل الحين</span></a>
+
 </div></header>
 
 <style>
@@ -269,6 +269,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 .cr summary{cursor:pointer}.cr ul{margin:8px 0 0;padding-inline-start:18px;direction:ltr;text-align:left;font-size:12px}.cr a{color:var(--mute)}
 .fab{position:fixed;bottom:18px;inset-inline-start:18px;z-index:30;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;color:#04210f;box-shadow:0 12px 30px -8px rgba(37,211,102,.7);animation:wa 2.4s infinite}
 .fab svg{width:32px;height:32px}
+.fab.ph2{bottom:92px;background:var(--or);color:#1a0c00;box-shadow:0 12px 30px -8px rgba(255,122,26,.7);animation:none}
+.fab.ph2 svg{width:28px;height:28px}
 @keyframes wa{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
 </style>
 <section class="end"><div class="wrap"><div class="box rv">
@@ -276,7 +278,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 <div class="cta"><a class="btn k" href="https://wa.me/9665XXXXXXXX?text=السلام عليكم، أبي خدمة كور وتخريم" data-wa target="_blank" rel="noopener">واتساب</a><a class="btn g" style="border-color:rgba(26,12,0,.3)" href="tel:+9665XXXXXXXX" data-tel>اتصال</a></div>
 </div></div></section>
 <footer><div class="wrap"><span>كور وتخريم الرياض · فتحات خرسانة بمكينة كور ألماس</span></div></footer>
-<nav class="mbar" aria-label="تواصل"><a class="btn w" href="https://wa.me/9665XXXXXXXX?text=السلام عليكم، أبي خدمة كور وتخريم" data-wa target="_blank" rel="noopener">واتساب</a><a class="btn o" href="tel:+9665XXXXXXXX" data-tel>اتصال</a></nav>
+<a class="fab ph2" href="tel:+9665XXXXXXXX" data-tel aria-label="اتصل الحين"><svg viewBox="0 0 24 24" fill="currentColor" ><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a>
 <a class="fab" href="https://wa.me/9665XXXXXXXX?text=السلام عليكم، أبي خدمة كور وتخريم" data-wa target="_blank" rel="noopener" aria-label="تواصل واتساب"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2.1 1.3 2.4 1.4.3.2.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></a>
 
 <style>
@@ -297,11 +299,11 @@ h1{font-size:clamp(36px,10.5vw,48px)}
 .steps{gap:14px;margin-top:28px}.st{padding:22px 20px}
 .wi{padding:14px}
 .box{padding:36px 22px;border-radius:24px}.box .cta{width:100%}
-.fab{display:none}
+.fab{width:56px;height:56px;bottom:16px}.fab.ph2{bottom:82px}.fab svg{width:28px;height:28px}.fab.ph2 svg{width:25px;height:25px}
 .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(19,19,19,.92);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
 .mbar .btn{justify-content:center;min-height:50px;padding:0 10px;font-size:16px}
-footer{padding-bottom:110px}
-.top .wrap{height:60px}.logo{font-size:17px}.logo i{width:28px;height:28px;border-width:3px}
+footer{padding-bottom:40px}
+.top .wrap{height:60px}.logo{font-size:19px}.logo i{width:30px;height:30px;border-width:3px}
 .top .btn{min-height:40px;padding:0 12px;font-size:14px}
 summary{font-size:16px;padding:16px 18px}
 }
