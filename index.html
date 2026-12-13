@@ -30,7 +30,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Tajawal",syst
 h1,h2,h3,.f{font-family:"Alexandria","Tajawal",sans-serif}
 a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;font:700 17px "Alexandria",sans-serif;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;font:700 17px "Alexandria",sans-serif;text-decoration:none;transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px)}
 .btn.o{background:var(--or);color:#160a00;box-shadow:0 10px 30px -10px rgba(255,122,26,.7)}
 .btn.w{background:var(--wa);color:#04210f;box-shadow:0 10px 30px -10px rgba(37,211,102,.6)}
@@ -306,6 +306,33 @@ footer{padding-bottom:110px}
 summary{font-size:16px;padding:16px 18px}
 }
 @media(max-width:360px){.top .btn span{display:none}.chips span:nth-child(4){display:none}}
+</style>
+<style>
+/* centered text */
+.hero .hg>div:first-child,.svc .wrap>.eye,.svc h2,.svc .lead,.res .eye,.res h2,.res .lead,.how .eye,.how h2,.why .eye,.why h2,.why .lead,.area .wrap,.faq .eye,.faq h2,.note{text-align:center}
+.lead{margin-inline:auto}
+.cta,.chips,.ar{justify-content:center}
+.badge{margin-inline:auto}.hero .hg>div:first-child{display:flex;flex-direction:column;align-items:center}
+.sv .tx{text-align:center;width:100%}
+.st{text-align:center}.st b{margin-inline:auto}
+.wi{flex-direction:column;align-items:center;text-align:center}
+.fq{margin-inline:auto}summary{justify-content:center;text-align:center;position:relative;padding-inline:52px}summary::after{position:absolute;inset-inline-end:20px}details p{text-align:center}
+.box{flex-direction:column;text-align:center;justify-content:center}.box .cta{justify-content:center}
+footer .wrap{justify-content:center;text-align:center}
+@media(max-width:700px){
+.hero{padding:40px 0 44px}
+.badge{margin-bottom:22px}
+h1{line-height:1.25;margin-bottom:22px;font-size:clamp(30px,8.4vw,40px)}
+h1 span{margin-top:4px}
+.hero p.lead{line-height:1.95;font-size:16.5px;max-width:34ch}
+.cta{margin-top:28px;gap:12px;width:100%;max-width:400px}
+.chips{margin-top:26px;gap:12px 20px;line-height:1.6}
+.lead{line-height:1.9}
+h2{line-height:1.3}
+.eye{margin-bottom:12px}
+}
+
+.gi figcaption{text-align:center}
 </style>
 <script>
 {
